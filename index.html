@@ -1,74 +1,435 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="hi">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Latest Job Vacancies | Careers</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RRB Group D Vacancy 2026</title>
+<meta name="description" content="RRB Group D Vacancy 2026 – 22,000 पद, ऑनलाइन आवेदन, आयु सीमा, योग्यता, महत्वपूर्ण तिथियाँ">
+<meta name="keywords" content="RRB Group D Vacancy 2026, Railway Group D Job, RRB Clerk Vacancy">
 
-  <!-- SEO for InfinityFree -->
-  <meta name="description" content="Latest government and private job vacancies. Apply online for new opportunities." />
-  <meta name="keywords" content="job vacancy, new vacancy, careers, apply job" />
-  <meta name="author" content="MohitCodes" />
+<style>
+:root{
+    --primary:#d22b2b;
+    --secondary:#e74c3c;
+    --bg:#fef5f5;
+    --card:#ffffff;
+    --text:#2c3e50;
+}
 
-  <!-- Favicon (optional) -->
-  <link rel="icon" href="favicon.ico" />
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
 
-  <style>
-    *{margin:0;padding:0;box-sizing:border-box}
-    body{font-family:Segoe UI,Arial,sans-serif;background:#f4f6fb;color:#222}
-    header{background:#1e293b;color:#fff;padding:20px;text-align:center}
-    header h1{font-size:26px}
-    header p{opacity:.9}
-    .container{max-width:1000px;margin:30px auto;padding:15px}
-    .vacancy-box{background:#fff;border-radius:12px;padding:20px;margin-bottom:20px;box-shadow:0 8px 20px rgba(0,0,0,0.08)}
-    .vacancy-box h2{color:#2563eb;margin-bottom:10px}
-    .badge{display:inline-block;background:#16a34a;color:#fff;padding:5px 12px;border-radius:20px;font-size:12px;margin-bottom:10px;animation:blink 1.5s infinite}
-    @keyframes blink{50%{opacity:.5}}
-    .details{margin:10px 0;line-height:1.7}
-    .details strong{color:#111}
-    .apply-btn{display:inline-block;margin-top:15px;background:#2563eb;color:#fff;padding:10px 20px;border-radius:8px;text-decoration:none;font-weight:600}
-    .apply-btn:hover{background:#1e40af}
-    footer{background:#1e293b;color:#cbd5f5;text-align:center;padding:15px;margin-top:40px;font-size:14px}
-    @media(max-width:600px){header h1{font-size:20px}}
-  </style>
+body{
+    background:var(--bg);
+    color:var(--text);
+    line-height:1.6;
+    padding:10px;
+}
+
+.container{
+    max-width:1100px;
+    margin:auto;
+    padding:10px;
+}
+
+.header{
+    background:linear-gradient(135deg, #d22b2b, #8b0000);
+    color:#fff;
+    padding:25px 15px;
+    border-radius:12px;
+    text-align:center;
+    margin-bottom:20px;
+    position:relative;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.header-content{
+    text-align:center;
+}
+
+.header-logo{
+    position:absolute;
+    left:15px;
+    top:50%;
+    transform:translateY(-50%);
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    overflow:hidden;
+    border:3px solid white;
+    box-shadow:0 3px 8px rgba(0,0,0,0.2);
+}
+
+.header-logo img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.header h1{
+    font-size:24px;
+    margin-bottom:10px;
+    line-height:1.3;
+}
+
+.header p{
+    margin-bottom:20px;
+}
+
+.card{
+    background:var(--card);
+    padding:20px 15px;
+    border-radius:12px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.08);
+    margin-bottom:20px;
+    overflow:hidden;
+}
+
+.card h2{
+    color:var(--primary);
+    margin-bottom:15px;
+    font-size:20px;
+    border-left:5px solid var(--primary);
+    padding-left:12px;
+    line-height:1.4;
+}
+
+.table-container{
+    overflow-x:auto;
+    -webkit-overflow-scrolling:touch;
+    margin:15px 0;
+    border-radius:8px;
+    border:1px solid #e5e7eb;
+}
+
+table{
+    width:100%;
+    min-width:500px;
+    border-collapse:collapse;
+}
+
+table tr:nth-child(even){
+    background:#f9f1f1;
+}
+
+table td{
+    border:1px solid #e5e7eb;
+    padding:12px 10px;
+    font-size:14px;
+}
+
+table tr:first-child td{
+    background:#ffebee;
+    font-weight:bold;
+    font-size:15px;
+}
+
+ul, ol{
+    padding-left:20px;
+}
+
+ul li, ol li{
+    margin-bottom:10px;
+    font-size:15px;
+}
+
+.apply-btn{
+    display:inline-block;
+    background:var(--secondary);
+    color:#fff;
+    padding:14px 28px;
+    border-radius:8px;
+    text-decoration:none;
+    font-weight:bold;
+    margin-top:10px;
+    font-size:16px;
+    transition:all 0.3s;
+}
+
+.apply-btn:hover{
+    background:var(--primary);
+    transform:translateY(-2px);
+    box-shadow:0 4px 12px rgba(210, 43, 43, 0.3);
+}
+
+.railway-logo-section{
+    text-align:center;
+    margin:30px 0;
+    padding:20px;
+    background:linear-gradient(to right, #f8f9fa, #ffffff);
+    border-radius:12px;
+    border:1px solid #e9ecef;
+}
+
+.main-logo{
+    width:120px;
+    height:120px;
+    margin:0 auto 15px;
+    border-radius:50%;
+    overflow:hidden;
+    border:4px solid #d22b2b;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.main-logo img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.logo-title{
+    color:#d22b2b;
+    font-size:22px;
+    font-weight:bold;
+    margin-top:10px;
+}
+
+.footer{
+    text-align:center;
+    font-size:14px;
+    color:#6b7280;
+    margin:30px 0 20px;
+    padding-top:20px;
+    border-top:1px solid #e5e7eb;
+}
+
+@media(max-width:768px){
+    .header{
+        padding:20px 15px 20px 70px;
+        justify-content:flex-start;
+        text-align:left;
+    }
+    
+    .header-logo{
+        left:10px;
+        width:50px;
+        height:50px;
+    }
+    
+    .header h1{
+        font-size:20px;
+    }
+    
+    .main-logo{
+        width:100px;
+        height:100px;
+    }
+    
+    .logo-title{
+        font-size:20px;
+    }
+}
+
+@media(max-width:480px){
+    .header{
+        padding:18px 12px 18px 65px;
+    }
+    
+    .header-logo{
+        width:45px;
+        height:45px;
+    }
+    
+    .header h1{
+        font-size:18px;
+    }
+    
+    .card{
+        padding:18px 12px;
+    }
+    
+    .card h2{
+        font-size:18px;
+    }
+    
+    table td{
+        padding:10px 8px;
+        font-size:13px;
+    }
+    
+    ul li, ol li{
+        font-size:14px;
+    }
+    
+    .apply-btn{
+        padding:12px 24px;
+        font-size:15px;
+        width:100%;
+        text-align:center;
+    }
+    
+    .main-logo{
+        width:90px;
+        height:90px;
+    }
+    
+    .logo-title{
+        font-size:18px;
+    }
+}
+
+@media(max-width:360px){
+    .header h1{
+        font-size:17px;
+    }
+    
+    .header-logo{
+        width:40px;
+        height:40px;
+    }
+    
+    .card h2{
+        font-size:17px;
+    }
+    
+    .logo-title{
+        font-size:16px;
+    }
+}
+</style>
 </head>
-<body>
 
-<header>
-  <h1>📢 Latest Job Vacancies</h1>
-  <p>Apply for new opportunities</p>
-</header>
+<body>
 
 <div class="container">
 
-  <!-- Vacancy Item -->
-  <div class="vacancy-box">
-    <span class="badge">New Vacancy</span>
-    <h2>Bihar DElEd</h2>
-    <div class="details">
-       <p><strong>DELED का मतलब:</strong> डी.एल.एड. (D.El.Ed.) का हिंदी में मतलब "डिप्लोमा इन एलीमेंट्री एजुकेशन" (Diploma in Elementary Education) है, जो 12वीं कक्षा के बाद किया जाने वाला एक 2 वर्षीय डिप्लोमा कोर्स है, जिसके ज़रिए उम्मीदवार प्राइमरी (कक्षा 1 से 8) और अपर प्राइमरी स्कूलों में सरकारी शिक्षक बन सकते हैं। यह कोर्स बच्चों के विकास, पढ़ाने के तरीकों और क्लासरूम स्किल्स पर केंद्रित होता है और इसे करने के बाद CTET/TET जैसी परीक्षा पास करके नौकरी के लिए अप्लाई किया जा सकता है। 
-मुख्य बातें:
-पूरा नाम (Full Form): डिप्लोमा इन एलीमेंट्री एजुकेशन (Diploma in Elementary Education).
-अवधि (Duration): यह एक 2 साल का डिप्लोमा कोर्स है, जिसे 4 सेमेस्टर में बांटा जाता है.
-उद्देश्य (Objective): प्राथमिक और उच्च प्राथमिक (कक्षा 1 से 8) स्तर के बच्चों को पढ़ाने के लिए शिक्षकों को प्रशिक्षित करना.
-योग्यता (Eligibility): आमतौर पर 12वीं कक्षा (किसी भी स्ट्रीम में) में न्यूनतम 50% अंक आवश्यक होते हैं.
-करियर (Career): इस कोर्स के बाद आप सरकारी और प्राइवेट स्कूलों में प्राइमरी टीचर बन सकते हैं; इसके लिए TET/CTET पास करना ज़रूरी है. 
-संक्षेप में, D.El.Ed. 12वीं के बाद शिक्षकों के लिए एक प्रोफेशनल कोर्स है जो आपको बच्चों को पढ़ाने के लिए तैयार करता है.  </p>
-      <p><strong>Qualification:</strong> आवेदक ने मान्यता प्राप्त बोर्ड या संस्था से कक्षा 12वीं पास की हो।</p>
-      <p><strong>अवधि :</strong> 2 Year </p>
-      <p><strong>परीक्षा का तरीका:</strong> कंप्यूटर आधारित परीक्षा (CBT) </p>
-      <p><strong>आवेदन शुरू होने की तिथि:</strong> 11 दिसंबर 2025 </p>
-      <p><strong>आवेदन करने की अंतिम तिथि :</strong> 24 दिसंबर 2025 </p>
-      <p><strong>परीक्षा की तिथि:</strong>19 जनवरी 2026 से लेकर 18 फरवरी 2026 तक.</p>
+    <div class="header">
+        <div class="header-logo">
+            <img src="https://i.pinimg.com/736x/ea/55/03/ea5503dc01dab1624f54ccaac2eacea1.jpg" alt="RRB Logo">
+        </div>
+        <div class="header-content">
+            <h1>RRB Group D Vacancy 2026</h1>
+            <p>भारतीय रेलवे भर्ती बोर्ड (Railway Recruitment Board)</p>
+            <p>MOHIT SAXENA</p>
+            <a href="https://rrbapply.gov.in" class="apply-btn" target="_blank">Comming from </a>
+        </div>
     </div>
-    <a href="https://form.bsebdeled.com/login" class="apply-btn">Apply Now</a>
-  </div>
 
-  <!-- Copy this box for new vacancy -->
+    <div class="card">
+        <h2>MOHIT SAXENA</h2>
+        <h2>📌 भर्ती अवलोकन</h2>
+        <div class="table-container">
+            <table>
+                <tr><td>लेख का नाम</td><td>RRB Group D Vacancy 2026</td></tr>
+                <tr><td>लेख का प्रकार</td><td>नवीनतम नौकरी</td></tr>
+                <tr><td>पद का नाम</td><td>ग्रुप डी (विभिन्न पद)</td></tr>
+                <tr><td>कुल पदों की संख्या</td><td>22,000</td></tr>
+                <tr><td>आवेदन प्रक्रिया</td><td>ऑनलाइन</td></tr>
+                <tr><td>आधिकारिक वेबसाइट</td><td>rrbapply.gov.in</td></tr>
+            </table>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>📅 महत्वपूर्ण तिथियाँ</h2>
+        <div class="table-container">
+            <table>
+                <tr><td>आवेदन शुरू होने की तिथि</td><td>21 जनवरी 2026</td></tr>
+                <tr><td>आवेदन करने की अंतिम तिथि</td><td>20 फरवरी 2026</td></tr>
+                <tr><td>प्रवेश पत्र जारी होने की तिथि</td><td>अधिसूचित की जाएगी</td></tr>
+                <tr><td>परीक्षा तिथि</td><td>अधिसूचित की जाएगी</td></tr>
+            </table>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>🎂 आयु सीमा (1 जनवरी 2026 तक)</h2>
+        <div class="table-container">
+            <table>
+                <tr><td>श्रेणी</td><td>न्यूनतम आयु</td><td>अधिकतम आयु</td></tr>
+                <tr><td>सामान्य वर्ग (पुरुष)</td><td>18 वर्ष</td><td>विभिन्न पदों के अनुसार</td></tr>
+                <tr><td>OBC / EWS</td><td>18 वर्ष</td><td>आरक्षण नियमानुसार छूट</td></tr>
+                <tr><td>SC / ST</td><td>18 वर्ष</td><td>आरक्षण नियमानुसार छूट</td></tr>
+                <tr><td>दिव्यांग व्यक्ति (PwD)</td><td>18 वर्ष</td><td>अतिरिक्त 10 वर्ष की छूट</td></tr>
+            </table>
+        </div>
+        <p style="margin-top:10px; font-size:14px; color:#666;">* सटीक आयु सीमा आधिकारिक अधिसूचना में उल्लिखित पदों के अनुसार भिन्न हो सकती है।</p>
+    </div>
+
+    <div class="card">
+        <h2>🎓 शैक्षणिक योग्यता</h2>
+        <ul>
+            <li>उम्मीदवार ने किसी मान्यता प्राप्त बोर्ड से <strong>कक्षा 10वीं (मैट्रिक) उत्तीर्ण</strong> की हो।</li>
+            <li>कुछ पदों के लिए आईटीआई (Industrial Training Institute) डिप्लोमा भी मान्य हो सकता है।</li>
+            <li>उम्मीदवार के पास मांगे गए सभी मूल दस्तावेज होने चाहिए।</li>
+        </ul>
+        <p style="margin-top:10px; font-size:14px; color:#666;">* विशिष्ट पदों के लिए सटीक योग्यता आधिकारिक अधिसूचना में देखें।</p>
+    </div>
+
+    <div class="card">
+        <h2>📊 चयन प्रक्रिया</h2>
+        <ul>
+            <li><strong>कंप्यूटर आधारित परीक्षा (CBT):</strong> पहला चरण, बहुविकल्पीय प्रश्न।</li>
+            <li><strong>शारीरिक दक्षता परीक्षण (PET):</strong> शारीरिक क्षमता का आकलन।</li>
+            <li><strong>दस्तावेज़ सत्यापन:</strong> सभी मूल प्रमाणपत्रों की जांच।</li>
+            <li><strong>चिकित्सा परीक्षण:</strong> अंतिम चयन से पूर्व।</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>📄 आवश्यक दस्तावेज (स्कैन कॉपी)</h2>
+        <ul>
+            <li>आधार कार्ड (अनिवार्य)</li>
+            <li>कक्षा 10वीं की मार्कशीट व प्रमाणपत्र</li>
+            <li>जाति / श्रेणी प्रमाण पत्र (यदि लागू हो)</li>
+            <li>निवास प्रमाण पत्र</li>
+            <li>दिव्यांगता प्रमाण पत्र (यदि लागू हो)</li>
+            <li>हस्ताक्षर (सफेद कागज पर काले स्याही से)</li>
+            <li>पासपोर्ट साइज की ताजा रंगीन फोटो</li>
+            <li>सक्रिय मोबाइल नंबर और ई-मेल आईडी</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>💰 आवेदन शुल्क</h2>
+        <div class="table-container">
+            <table>
+                <tr><td>श्रेणी</td><td>शुल्क (भारतीय रुपया)</td><td>शुल्क वापसी*</td></tr>
+                <tr><td>सामान्य (GEN) / OBC / EWS</td><td>₹ 500/-</td><td>नहीं</td></tr>
+                <tr><td>अनुसूचित जाति (SC) / अनुसूचित जनजाति (ST)</td><td>₹ 250/-</td><td>नहीं</td></tr>
+                <tr><td>दिव्यांग (PwD) / ट्रांसजेंडर</td><td>₹ 250/-</td><td>नहीं</td></tr>
+                <tr><td>सभी श्रेणियों की महिलाएं</td><td>₹ 250/-</td><td>नहीं</td></tr>
+            </table>
+        </div>
+        <p style="margin-top:10px; font-size:14px; color:#666;">* आवेदन शुल्क का भुगतान ऑनलाइन मोड (क्रेडिट/डेबिट कार्ड, नेट बैंकिंग, UPI) से करना होगा और यह किसी भी स्थिति में वापस नहीं किया जाएगा।</p>
+    </div>
+
+    <div class="railway-logo-section">
+        <div class="main-logo">
+            <img src="https://i.pinimg.com/736x/ea/55/03/ea5503dc01dab1624f54ccaac2eacea1.jpg" alt="भारतीय रेलवे लोगो">
+        </div>
+        <div class="logo-title">भारतीय रेलवे</div>
+        <p style="margin-top:10px; color:#666;">राष्ट्र की जीवन रेखा</p>
+    </div>
+
+    <div class="card">
+        <h2>🛠️ आवेदन कैसे करें?</h2>
+        <ol>
+            <li><strong>आधिकारिक वेबसाइट पर जाएँ:</strong> <a href="https://rrbapply.gov.in" target="_blank">rrbapply.gov.in</a>.</li>
+            <li><strong>नया पंजीकरण:</strong> "New Registration" पर क्लिक करें और अपना मोबाइल नंबर व ईमेल आईडी दर्ज करें। OTP सत्यापन के बाद एक अस्थायी पंजीकरण संख्या प्राप्त होगी।</li>
+            <li><strong>लॉग इन करें:</strong> प्राप्त क्रेडेंशियल्स से लॉग इन करें।</li>
+            <li><strong>आवेदन फॉर्म भरें:</strong> व्यक्तिगत विवरण, शैक्षिक योग्यता, पसंद का RRB क्षेत्र आदि सावधानीपूर्वक भरें।</li>
+            <li><strong>दस्तावेज अपलोड करें:</strong> निर्धारित साइज व फॉर्मेट में फोटो, हस्ताक्षर और प्रमाणपत्रों की स्कैन कॉपी अपलोड करें।</li>
+            <li><strong>आवेदन शुल्क जमा करें:</strong> अपनी श्रेणी के अनुसार शुल्क का ऑनलाइन भुगतान करें।</li>
+            <li><strong>सबमिट करें व प्रिंट आउट लें:</strong> आवेदन फॉर्म का अंतिम सबमिशन करें और पावती पत्र (Acknowledgement Slip) का प्रिंट आउट सुरक्षित रख लें।</li>
+        </ol>
+        <p style="margin-top:15px; padding:10px; background-color:#fff8e1; border-left:4px solid #ffc107; border-radius:4px;">
+            <strong>सलाह:</strong> आवेदन की अंतिम तिथि (20 फरवरी 2026) से कुछ दिन पहले ही फॉर्म जमा कर दें। अंतिम घंटे में तकनीकी समस्या या सर्वर भीड़ के कारण आवेदन न होने का जोखिम रहता है।
+        </p>
+    </div>
+
+    <div class="footer">
+        <p><strong>अस्वीकरण:</strong> यह पृष्ठ केवल सूचनात्मक उद्देश्य के लिए है। सभी आधिकारिक व विस्तृत जानकारी के लिए कृपया रेलवे भर्ती बोर्ड (RRB) की आधिकारिक वेबसाइट <a href="https://indianrailways.gov.in" target="_blank">indianrailways.gov.in</a> या संबंधित क्षेत्रीय RRB की वेबसाइट देखें।</p>
+        <p style="margin-top:15px;">© 2026 Mohitsaxena | Privacy Policy | Terms</p>
+    </div>
 
 </div>
 
 </body>
 </html>
-
-
